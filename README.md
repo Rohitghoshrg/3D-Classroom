@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=3D%20Classroom%20%F0%9F%8E%93&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Interactive%20OpenGL%20classroom%20in%20a%20cosmic%20orbit&descSize=17&descAlignY=72" alt="3D Classroom 🎓"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4A6FA5&height=170&section=header&text=3D%20Classroom%20%F0%9F%8E%93&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Interactive%20OpenGL%20classroom%20in%20a%20cosmic%20orbit&descSize=17&descAlignY=72" alt="3D Classroom 🎓"/>
 </p>
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
-<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
 
 
 <p align="center">
@@ -399,10 +397,9 @@ Author
 3D Classroom - Computer Graphics Project
 Built using C++, OpenGL, GLFW, GLAD, and GLM.
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -410,5 +407,5 @@ Built using C++, OpenGL, GLFW, GLAD, and GLM.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4A6FA5&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
