@@ -1,3 +1,18 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=3D%20Classroom%20%F0%9F%8E%93&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Interactive%20OpenGL%20classroom%20in%20a%20cosmic%20orbit&descSize=17&descAlignY=72" alt="3D Classroom 🎓"/>
+</p>
+
+<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
+<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL"/>
+  <img src="https://img.shields.io/badge/GLFW-0B0033?style=for-the-badge&logo=opengl&logoColor=white" alt="GLFW"/>
+  <img src="https://img.shields.io/badge/GLM-3B1D8F?style=for-the-badge&logo=cplusplus&logoColor=white" alt="GLM"/>
+</p>
+
 3D Classroom - Computer Graphics Project
 A 3D classroom scene created using C++, OpenGL, GLFW, GLAD, and GLM.
 The project demonstrates important concepts of computer graphics including 3D transformations, camera/viewing transformations, lighting, materials, animation, and interactive controls.
@@ -383,3 +398,17 @@ ________________________________________
 Author
 3D Classroom - Computer Graphics Project
 Built using C++, OpenGL, GLFW, GLAD, and GLM.
+
+<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
+
+<p align="center">
+  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
+  <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
+  <a href="https://github.com/Rohitghoshrg">🐙 GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+</p>
