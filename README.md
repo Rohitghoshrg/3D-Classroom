@@ -1,15 +1,18 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4A6FA5&height=170&section=header&text=3D%20Classroom%20%F0%9F%8E%93&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Interactive%20OpenGL%20classroom%20in%20a%20cosmic%20orbit&descSize=17&descAlignY=72" alt="3D Classroom 🎓"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,50:C7D2FE,100:DDD6FE&height=190&section=header&text=3D%20Classroom%20%F0%9F%8E%93&fontSize=42&fontColor=334155&animation=fadeIn&desc=Interactive%20OpenGL%20classroom%20experience&descSize=16&descAlignY=74" alt="3D Classroom" width="100%"/>
 </p>
-
-
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL"/>
-  <img src="https://img.shields.io/badge/GLFW-0B0033?style=for-the-badge&logo=opengl&logoColor=white" alt="GLFW"/>
-  <img src="https://img.shields.io/badge/GLM-3B1D8F?style=for-the-badge&logo=cplusplus&logoColor=white" alt="GLM"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=2563EB&center=true&vCenter=true&width=680&lines=Interactive%20OpenGL%20classroom%20experience;Built+by+Rohit+Ghosh;Frontend+Web+Developer+%7C+Digital+Marketer" alt="Interactive OpenGL classroom experience"/>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/> <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL"/> <img src="https://img.shields.io/badge/GLFW-0B0033?style=for-the-badge&logo=opengl&logoColor=white" alt="GLFW"/> <img src="https://img.shields.io/badge/GLM-3B1D8F?style=for-the-badge&logo=cplusplus&logoColor=white" alt="GLM"/>
+</p>
+
+<table align="center"><tr><td align="center" width="25%">🚪<br/><b>Sliding Door</b><br/><sub>Interactive scene</sub></td><td align="center" width="25%">🌀<br/><b>Ceiling Fan</b><br/><sub>Rotating animation</sub></td><td align="center" width="25%">🎥<br/><b>Camera</b><br/><sub>Movable viewpoint</sub></td><td align="center" width="25%">💡<br/><b>Phong Lighting</b><br/><sub>Point & spot lights</sub></td></tr></table>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:BFDBFE,50:C7D2FE,100:DDD6FE&height=4&section=header" width="100%" alt=""/></p>
 
 3D Classroom - Computer Graphics Project
 A 3D classroom scene created using C++, OpenGL, GLFW, GLAD, and GLM.
@@ -397,15 +400,13 @@ Author
 3D Classroom - Computer Graphics Project
 Built using C++, OpenGL, GLFW, GLAD, and GLM.
 
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:BFDBFE,50:C7D2FE,100:DDD6FE&height=4&section=header" width="100%" alt=""/></p>
 
 <p align="center">
-  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
-  Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b> · Frontend Web Developer & Digital Marketer · Dhaka, Bangladesh<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
   <a href="https://github.com/Rohitghoshrg">🐙 GitHub</a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4A6FA5&height=110&section=footer&animation=twinkling" alt="footer"/>
-</p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,50:C7D2FE,100:DDD6FE&height=100&section=footer" alt="" width="100%"/></p>
